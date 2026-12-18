@@ -39,6 +39,14 @@ Rejected drafts, for the record:
   the raise because it gives the cat no motive.
 The raise won because it gives the cat an agenda: this is not a cat
 covering for its human, it is a cat exploiting the vacancy.
+
+Revision pass: re-read the line aloud against the 200-character cap
+and considered trimming "everything else" to "the rest" to buy room
+for a fourth beat (a forwarded thread, a scheduled nap). Rejected:
+three beats is the classic comic rhythm, a fourth would dilute the
+sitting-on-it closer, and "everything else" carries the dismissive
+shrug that "the rest" does not. The line stands as written; this
+note records that the trim was weighed, not overlooked.
 """
 import os
 import sys
